@@ -4,17 +4,17 @@
 class PraetorTui < Formula
   desc "Terminal client for The Eternal City"
   homepage "https://github.com/cyber-godzilla/praetor"
-  version "0.6.2"
+  version "0.6.3"
   license "GPL-3.0"
 
   on_macos do
     on_arm do
       url "https://github.com/cyber-godzilla/praetor/releases/download/v#{version}/praetor-tui_#{version}_darwin_arm64.tar.gz"
-      sha256 "26ee088b67b01e89d5302282e2980dd7a8c017a730d458635f78c83adec1e4f9"
+      sha256 "c759cd18d4457e4e345e81d09a254624935d8ae206f5de96a9bb3a47f826e928"
     end
     on_intel do
       url "https://github.com/cyber-godzilla/praetor/releases/download/v#{version}/praetor-tui_#{version}_darwin_amd64.tar.gz"
-      sha256 "9bc58d60fe7e2236c29d601e7f47cbc606871d691c4f7083fcadf8210ca242fc"
+      sha256 "3b35c4b23f464351c18be2bb4339abe0ef3f5235eddfb82cc134000589451764"
     end
   end
 
