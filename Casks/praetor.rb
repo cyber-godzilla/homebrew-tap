@@ -3,8 +3,8 @@
 # Rendered from this template by packaging/homebrew/render.sh and pushed to
 # cyber-godzilla/homebrew-tap (Casks/praetor.rb).
 cask "praetor" do
-  version "0.6.5"
-  sha256 "abc45870c402e2404504869325f6dc906bd684c695da0dea18b380581d249482"
+  version "0.6.6"
+  sha256 "311082ffdaedc1c3f93ca62c07c5df8c62b63e97da140688cad968e9b7672695"
 
   url "https://github.com/cyber-godzilla/praetor/releases/download/v#{version}/Praetor_#{version}_darwin_universal.zip"
   name "Praetor"
